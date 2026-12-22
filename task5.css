@@ -1,0 +1,56 @@
+body{
+    background-color:green;
+}
+h2{
+    color: aliceblue;
+}
+#Card1{
+    
+    height: 550px;
+    width: 400px;
+    border: 1px solid white;
+    margin: 20px;
+    display: inline-block;
+    background-color: aliceblue;
+}
+#Card2{
+    height: 550px;
+    width: 400px;
+    border: 1px solid white;
+    margin: 20px;
+    display: inline-block;
+    background-color: aliceblue;
+    border-radius: 2;
+}
+#Card3{
+    height: 595px;
+    width: 400px;
+    border: 1px solid white;
+    margin: 20px;
+    display: inline-block;
+    background-color: aliceblue;
+}
+#Card1 img{
+    width: 100;
+    height: 190px;
+}
+#Card2 img{
+    width: 100;
+    height: 195px;
+}
+#Card3 img{
+    width: 100;
+    height: 275px;
+}
+#P{
+    color: green;
+}
+p{
+    color: blue;
+}
+button{
+    height: 50px;
+    width: 400px;
+    color:white;
+    background-color: blue;
+}
